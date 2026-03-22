@@ -2,15 +2,12 @@
 
 ## 260309 | 1주차
 - [1주차(0309)](https://github.com/carrotbyroot77/26-1_AIDT/wiki/1%EC%A3%BC%EC%B0%A8(0309))
-    - (1)
-    - (2)<br>
 <br>
 <br>
 
 
 ## 260316 | 2주차
-- 
-    - (1)
-    - (2)<br>
+- [2주차(0316)](https://github.com/carrotbyroot77/26-1_AIDT/wiki/2%EC%A3%BC%EC%B0%A8(0316))
+
 <br>
 <br>
