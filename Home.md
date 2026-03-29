@@ -14,7 +14,7 @@
 
 
 ## 260323 | 3주차
-- 00
+- [3주차(0323)](https://github.com/carrotbyroot77/26-1_AIDT/wiki/3%EC%A3%BC%EC%B0%A8(0323))
 
 <br>
 <br>
