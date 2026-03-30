@@ -14,7 +14,6 @@
 
 
 ## 260323 | 3주차
-- [[3주차(0323)](https://github.com/carrotbyroot77/26-1_AIDT/wiki/3%EC%A3%BC%EC%B0%A8(0323))](https://github.com/carrotbyroot77/26-1_AIDT/wiki/3%EC%A3%BC%EC%B0%A8(0323)%E2%80%90-404-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%EC%9A%A9-%EC%83%88%EB%A1%9C%EC%9A%B4-%ED%8E%98%EC%9D%B4%EC%A7%80)
-
+- [3주차(0323)‐ 404 문제 해결용 새로운 페이지](https://github.com/carrotbyroot77/26-1_AIDT/wiki/3%EC%A3%BC%EC%B0%A8(0323)%E2%80%90-404-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%EC%9A%A9-%EC%83%88%EB%A1%9C%EC%9A%B4-%ED%8E%98%EC%9D%B4%EC%A7%80)
 <br>
 <br>
