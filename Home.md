@@ -25,6 +25,11 @@
 <br>
 <br>
 
+## 260406 | 5주차
+- [5주차(0406)](https://github.com/carrotbyroot77/26-1_AIDT/wiki/5%EC%A3%BC%EC%B0%A8(0406))
+<br>
+<br>
+
 ---
 ...<br>
 
