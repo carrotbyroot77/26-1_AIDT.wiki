@@ -30,7 +30,7 @@
 <br>
 <br>
 
-##260413 | 6주차
+## 260413 | 6주차
 - [6주차(0413)](https://github.com/carrotbyroot77/26-1_AIDT/wiki/6%EC%A3%BC%EC%B0%A8(0413))
 <br>
 <br>
